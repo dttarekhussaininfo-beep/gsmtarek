@@ -1,0 +1,6 @@
+{
+  "name": "TRUST MOBILE SERVICING & TRAINING CENTER",
+  "description": "Offline-first POS, inventory management, invoicing, and admin hub for mobile servicing and technical training centers on Android and Windows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,28 @@
+appId: com.trustmobile.adminhub
+productName: TRUST MOBILE SERVICING & TRAINING CENTER
+directories:
+  output: release-windows
+  buildResources: build
+files:
+  - dist/**/*
+  - electron/**/*
+  - build/icon.png
+  - build/icon.ico
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Trust Mobile Admin Hub
+  artifactName: TRUST_MOBILE_WINDOWS_Setup.${ext}
+portable:
+  artifactName: TRUST_MOBILE_WINDOWS_Portable.${ext}
